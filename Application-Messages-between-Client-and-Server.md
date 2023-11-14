@@ -11,7 +11,6 @@ When the client connects to the server, it sends a message indicating its runnin
 
 When the client wants to display a message on the screen, it sends the following JSON, replacing "value" with the actual message:
 
-# Client to Server 📨
 ### Show Message Example:
 `{"type": "show", "value": "Hello World"}` 💬 <br><br><br>
 
